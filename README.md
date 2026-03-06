@@ -42,4 +42,4 @@ Vous pouvez demander la suppression de votre compte et de toutes les données as
 ## 7. Contact
 
 Pour toute question concernant cette politique, contactez-nous à :
-**Email : support@techpal.com** (À adapter avec votre adresse réelle)
+**Email : support@clovi.com** 
